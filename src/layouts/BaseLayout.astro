@@ -1,0 +1,32 @@
+---
+/**
+ * Layout base – envoltura común con meta SEO y estructura HTML.
+ * Usado por todas las páginas estáticas del landing.
+ */
+import '@/styles/global.scss';
+
+interface Props {
+  title: string;
+  description: string;
+  keywords?: string[];
+  canonical?: string;
+}
+
+const { title, description, keywords = [], canonical } = Astro.props;
+const metaKeywords = keywords.join(', ');
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={description} />
+    <meta name="keywords" content={metaKeywords} />
+    {canonical && <link rel="canonical" href={canonical} />}
+    <title>{title}</title>
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>

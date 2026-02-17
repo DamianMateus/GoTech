@@ -1,0 +1,56 @@
+---
+/**
+ * Hero – sección principal del landing.
+ * Feature: landing
+ */
+---
+
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero__inner">
+    <h1 id="hero-title" class="hero__title">Soluciones de datos que impulsan tu negocio</h1>
+    <p class="hero__lead">
+      TiData ofrece servicios de análisis, integración y visualización de datos para ayudarte a tomar mejores decisiones.
+    </p>
+    <a href="#contacto" class="hero__cta">Contactar</a>
+  </div>
+</section>
+
+<style lang="scss" is:global>
+  .hero {
+    padding: 3rem 1.5rem;
+    text-align: center;
+  }
+
+  .hero__inner {
+    max-width: 640px;
+    margin: 0 auto;
+  }
+
+  .hero__title {
+    margin: 0 0 1rem;
+    font-size: clamp(1.75rem, 5vw, 2.5rem);
+    font-weight: 700;
+    line-height: 1.2;
+  }
+
+  .hero__lead {
+    margin: 0 0 1.5rem;
+    font-size: 1.125rem;
+    color: var(--color-text-muted, #666);
+  }
+
+  .hero__cta {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    background: var(--color-accent, #2563eb);
+    color: #fff;
+    border-radius: 0.5rem;
+    text-decoration: none;
+    font-weight: 600;
+
+    &:hover {
+      text-decoration: none;
+      opacity: 0.9;
+    }
+  }
+</style>

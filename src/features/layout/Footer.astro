@@ -1,0 +1,32 @@
+---
+/**
+ * Footer – pie del sitio (landing).
+ * Feature: layout
+ */
+---
+
+<footer class="footer">
+  <div class="footer__inner">
+    <p class="footer__copy">&copy; {new Date().getFullYear()} TiData. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+<style lang="scss" is:global>
+  .footer {
+    padding: 1.5rem;
+    border-top: 1px solid var(--color-border, #e5e7eb);
+    margin-top: auto;
+  }
+
+  .footer__inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .footer__copy {
+    margin: 0;
+    font-size: 0.875rem;
+    color: var(--color-text-muted, #666);
+  }
+</style>

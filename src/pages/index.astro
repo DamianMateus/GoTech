@@ -1,0 +1,70 @@
+---
+/**
+ * Página principal del landing – estática, con palabras clave para SEO.
+ */
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Header from '@/features/layout/Header.astro';
+import Footer from '@/features/layout/Footer.astro';
+import Hero from '@/features/landing/Hero.astro';
+---
+
+<BaseLayout
+  title="TiData – Soluciones de datos y análisis para tu negocio"
+  description="Servicios de análisis de datos, integración y visualización. TiData te ayuda a tomar mejores decisiones con datos."
+  keywords={[
+    'datos',
+    'análisis de datos',
+    'business intelligence',
+    'visualización de datos',
+    'integración de datos',
+    'TiData',
+  ]}
+>
+  <div class="page">
+    <Header />
+    <main>
+      <Hero />
+      <section id="servicios" class="section" aria-labelledby="servicios-title">
+        <div class="section__inner">
+          <h2 id="servicios-title">Servicios</h2>
+          <p>Análisis, integración y visualización de datos a medida.</p>
+        </div>
+      </section>
+      <section id="contacto" class="section" aria-labelledby="contacto-title">
+        <div class="section__inner">
+          <h2 id="contacto-title">Contacto</h2>
+          <p>¿Hablamos? Escríbenos para conocer cómo podemos ayudarte.</p>
+        </div>
+      </section>
+    </main>
+    <Footer />
+  </div>
+</BaseLayout>
+
+<style lang="scss">
+  .page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  main {
+    flex: 1;
+  }
+
+  .section {
+    padding: 2rem 1.5rem;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .section__inner h2 {
+    margin: 0 0 0.5rem;
+    font-size: 1.5rem;
+  }
+
+  .section__inner p {
+    margin: 0;
+    color: var(--color-text-muted, #666);
+  }
+</style>

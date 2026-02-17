@@ -1,0 +1,38 @@
+// =============================================================================
+// Estilos globales – base y reset ligero
+// Variables inyectadas por Vite (astro.config.mjs): @/styles/_variables.scss
+// =============================================================================
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  font-family: $font-sans;
+  color: $color-text;
+  background-color: $color-bg;
+  line-height: 1.5;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: $color-accent;
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
